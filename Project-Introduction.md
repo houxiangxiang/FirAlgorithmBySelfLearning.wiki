@@ -41,8 +41,12 @@
 # 项目架构
 
 我们的程序是一个单机程序。大体上我们可以认为我们的程序可以分为三个层次，如下图所示：
+
 ![fir_level drawio](https://github.com/user-attachments/assets/6543e756-874e-4149-aa6d-94182c44a60d)
 
+* UI Controller：获取并在UI上显示当前的状态
+* Policy Engine：更具当前的状态和历史的策略权重，决定转移到哪一个下一状态
+* DAO：即data-access-object，负责从文件读取历史状态和转移策略的信息和将新的状态和转移策略写入到文件中
 
 # 技术选择
 
