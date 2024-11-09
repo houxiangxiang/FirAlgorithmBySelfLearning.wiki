@@ -42,7 +42,7 @@
 
 我们的程序是一个单机程序。大体上我们可以认为我们的程序可以分为三个层次，如下图所示：
 
-![fir_level drawio (1)](https://github.com/user-attachments/assets/171300f1-eebb-4b71-b735-8a4dbbc1028c)
+![fir_level drawio (2)](https://github.com/user-attachments/assets/6b78c2c1-a31d-48ed-bf88-3201ffac79d5)
 
 * UI Controller：获取并在UI上显示当前的状态
 * Policy Engine：更具当前的状态和历史的策略权重，决定转移到哪一个下一状态
